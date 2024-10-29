@@ -9,7 +9,7 @@ from torchvision import transforms
 torch.set_float32_matmul_precision(["high", "highest"][0])
 
 birefnet = AutoModelForImageSegmentation.from_pretrained(
-    "ZhengPeng7/BiRefNet", trust_remote_code=True
+    "briaai/BRIA-RMBG-1.4", trust_remote_code=True
 )
 birefnet.to("cuda")
 transform_image = transforms.Compose(
