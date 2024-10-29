@@ -48,8 +48,8 @@ def process_file(f):
     transparent.save(name_path)
     return name_path
 
-slider1 = ImageSlider(label="birefnet", type="pil")
-slider2 = ImageSlider(label="birefnet", type="pil")
+slider1 = ImageSlider(label="RMBG-2.0", type="pil")
+slider2 = ImageSlider(label="RMBG-2.0", type="pil")
 image = gr.Image(label="Upload an image")
 image2 = gr.Image(label="Upload an image",type="filepath")
 text = gr.Textbox(label="Paste an image URL")
@@ -69,7 +69,7 @@ tab3 = gr.Interface(process_file, inputs=image2, outputs=png_file, examples=["gi
 
 
 demo = gr.TabbedInterface(
-    [tab1, tab2,tab3], ["image", "text","png"], title="birefnet for background removal"
+    [tab1, tab2,tab3], ["image", "text","png"], title="RMBG-2.0 for background removal"
 )
 
 if __name__ == "__main__":
