@@ -56,10 +56,10 @@ text = gr.Textbox(label="Paste an image URL")
 png_file = gr.File(label="output png file")
 
 
-chameleon = load_img("butterfly.jpg", output_type="pil")
+chameleon = load_img("giraffe.jpg", output_type="pil")
 
 url = "http://farm9.staticflickr.com/8488/8228323072_76eeddfea3_z.jpg"
-# url = "https://hips.hearstapps.com/hmg-prod/images/gettyimages-1229892983-square.jpg"
+
 tab1 = gr.Interface(
     fn, inputs=image, outputs=slider1, examples=[chameleon], api_name="image"
 )
