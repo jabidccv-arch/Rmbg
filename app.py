@@ -21,11 +21,11 @@ transform_image = transforms.Compose(
 )
 
 def fn(image):
+    image_path = process_file(image)
     im = load_img(image, output_type="pil")
     im = im.convert("RGB")
     origin = im.copy()
-    image = process(im)
-    image_path = process_file(f)
+    image = process(im)    
     return (image, origin), image_path
 
 @spaces.GPU
