@@ -25,7 +25,8 @@ def fn(image):
     im = im.convert("RGB")
     origin = im.copy()
     image = process(im)
-    return (image, origin)
+    image_path = process_file(f)
+    return (image, origin), image_path
 
 @spaces.GPU
 def process(image):
@@ -61,15 +62,15 @@ chameleon = load_img("giraffe.jpg", output_type="pil")
 url = "http://farm9.staticflickr.com/8488/8228323072_76eeddfea3_z.jpg"
 
 tab1 = gr.Interface(
-    fn, inputs=image, outputs=slider1, examples=[chameleon], api_name="image"
+    fn, inputs=image, outputs=[slider1, png_file], examples=[chameleon], api_name="image"
 )
 
-tab2 = gr.Interface(fn, inputs=text, outputs=slider2, examples=[url], api_name="text")
-tab3 = gr.Interface(process_file, inputs=image2, outputs=png_file, examples=["giraffe.jpg"], api_name="png")
+tab2 = gr.Interface(fn, inputs=text, outputs=[slider2, png_file], examples=[url], api_name="text")
+# tab3 = gr.Interface(process_file, inputs=image2, outputs=png_file, examples=["giraffe.jpg"], api_name="png")
 
 
 demo = gr.TabbedInterface(
-    [tab1, tab2,tab3], ["input image", "input url","png output"], title="RMBG-2.0 for background removal"
+    [tab1, tab2], ["input image", "input url"], title="RMBG-2.0 for background removal"
 )
 
 if __name__ == "__main__":
