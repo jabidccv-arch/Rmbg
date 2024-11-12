@@ -1,3 +1,4 @@
+import os
 import gradio as gr
 from gradio_imageslider import ImageSlider
 from loadimg import load_img
