@@ -81,12 +81,12 @@ demo = gr.TabbedInterface(
     "<span style='font-size:16px; font-weight:300;'>"
     "Background removal model developed by "
     "<a href='https://bria.ai' target='_blank'>BRIA.AI</a>, trained on a carefully selected dataset,<br> "
-    "and is available as an open-source model for non-commercial use.<br>"
-    "<strong> For testing upload your image and wait.<br>"
+    "and is available as an open-source model for non-commercial use.</span><br>"
+    "<span style='font-size:16px; font-weight:500;'> For testing upload your image and wait.<br>"
     "<a href='https://go.bria.ai/3ZCBTLH' target='_blank'>Commercial use license</a> | "
     "<a href='https://huggingface.co/briaai/RMBG-2.0' target='_blank'>Model card</a> | "
     "<a href='https://blog.bria.ai/brias-new-state-of-the-art-remove-background-2.0-outperforms-the-competition' target='_blank'>Blog</a>"
-    "</strong></span>"
+    "</span>"
 )
 
 
