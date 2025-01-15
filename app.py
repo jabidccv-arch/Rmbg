@@ -76,7 +76,7 @@ tab3 = gr.Interface(process_file, inputs=image2, outputs=png_file, examples=["gi
 
 
 demo = gr.TabbedInterface(
-    [tab1, tab2], ["input image", "input url"], title="RMBG-2.0 for background removal <br> To purchase a commercial license, simply click <a href='https://go.bria.ai/3ZCBTLH' target='_blank'><b>Here</b></a>"
+    [tab1, tab2], ["input image", "input url"], title="RMBG-2.0 for background removal <br> Background removal model developed by <a href='https://bria.ai' target='_blank'>BRIA.AI</a>, trained on a carefully selected dataset, and is available as an open-source model for non-commercial use.<br>For testing upload your image and wait.<br><a href='https://go.bria.ai/3ZCBTLH' target='_blank'>Commercial use license</a> | <a href='https://link-to-model-card' target='_blank'>Model card</a> | <a href='https://link-to-blog' target='_blank'>Blog</a>"
 
 
 
