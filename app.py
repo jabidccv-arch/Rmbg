@@ -75,8 +75,34 @@ tab2 = gr.Interface(fn, inputs=text, outputs=[slider2, gr.File(label="output png
 tab3 = gr.Interface(process_file, inputs=image2, outputs=png_file, examples=["giraffe.jpg"], api_name="png")
 
 
+import gradio as gr
+
+hyperlinks = {
+    "BRIA.AI": "https://bria.ai",
+    "Commercial use license": "https://go.bria.ai/3ZCBTLH",
+    "Model card": "https://huggingface.co/briaai/RMBG-2.0",
+    "Blog": "https://blog.bria.ai/brias-new-state-of-the-art-remove-background-2.0-outperforms-the-competition"
+}
+
+# Create a formatted description with hyperlinks
+description = f"""
+Background removal model developed by <a href='{hyperlinks["BRIA.AI"]}' target='_blank'>BRIA.AI</a>, trained on a carefully selected dataset, and is available as an open-source model for non-commercial use. 
+For testing upload your image and wait. 
+<a href='{hyperlinks["Commercial use license"]}' target='_blank'>Commercial use license</a> | 
+<a href='{hyperlinks["Model card"]}' target='_blank'>Model card</a> | 
+<a href='{hyperlinks["Blog"]}' target='_blank'>Blog</a>
+"""
+
+# Define tabs for the interface
+tab1 = gr.inputs.Image(label="Upload Image")
+tab2 = gr.inputs.Textbox(label="Enter URL")
+
+# Create the Gradio interface
 demo = gr.TabbedInterface(
-    [tab1, tab2], ["input image", "input url"], title="RMBG-2.0 for background removal <br> To purchase a commercial license, simply click <a href='https://go.bria.ai/3ZCBTLH' target='_blank'><b>Here</b></a>"
+    [tab1, tab2],
+    ["input image", "input url"],
+    title="RMBG-2.0 for background removal",
+    description=description
 )
 
 if __name__ == "__main__":
