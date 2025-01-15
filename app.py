@@ -84,7 +84,6 @@ hyperlinks = {
     "Blog": "https://blog.bria.ai/brias-new-state-of-the-art-remove-background-2.0-outperforms-the-competition"
 }
 
-# Create a formatted description with hyperlinks
 description = f"""
 Background removal model developed by <a href='{hyperlinks["BRIA.AI"]}' target='_blank'>BRIA.AI</a>, trained on a carefully selected dataset, and is available as an open-source model for non-commercial use. 
 For testing upload your image and wait. 
@@ -93,11 +92,9 @@ For testing upload your image and wait.
 <a href='{hyperlinks["Blog"]}' target='_blank'>Blog</a>
 """
 
-# Define tabs for the interface
 tab1 = gr.inputs.Image(label="Upload Image")
 tab2 = gr.inputs.Textbox(label="Enter URL")
 
-# Create the Gradio interface
 demo = gr.TabbedInterface(
     [tab1, tab2],
     ["input image", "input url"],
