@@ -87,12 +87,14 @@ demo = gr.TabbedInterface(
     "<a href='https://huggingface.co/briaai/RMBG-2.0' target='_blank'>Model card</a> | "
     "<a href='https://blog.bria.ai/brias-new-state-of-the-art-remove-background-2.0-outperforms-the-competition' target='_blank'>Blog</a>"
     "</span>"
+    "<span style='font-size:16px; font-weight:300;'>"
     "API Endpoint available on fal.ai: "
     "<a href='https://fal.ai/models/fal-ai/bria/background/remove' target='_blank'>API Endpoint</a>"
     "ComfyUI node is available here: "
     "<a href='https://github.com/Bria-AI/ComfyUI-BRIA-API' target='_blank'>ComfyUI Node</a>"
     "Purchase commercial weigths for commercial use:"
     "<a href='https://go.bria.ai/3D5EGp0' target='_blank'>here</a>"
+    "</span>"
 )
 
 
