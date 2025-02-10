@@ -92,7 +92,7 @@ demo = gr.TabbedInterface(
     "<a href='https://fal.ai/models/fal-ai/bria/background/remove' target='_blank'>API Endpoint</a><br>"
     "ComfyUI node is available here: "
     "<a href='https://github.com/Bria-AI/ComfyUI-BRIA-API' target='_blank'>ComfyUI Node</a><br>"
-    "Purchase commercial weigths for commercial use:"
+    "Purchase commercial weigths for commercial use: "
     "<a href='https://go.bria.ai/3D5EGp0' target='_blank'>here</a>"
     "</span>"
 )
