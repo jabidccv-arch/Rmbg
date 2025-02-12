@@ -89,7 +89,7 @@ demo = gr.TabbedInterface(
     "</span><br>"
     "<span style='font-size:16px; font-weight:300;'>"
     "API Endpoint available on: "
-    "<a href='https://platform.bria.ai/console/api/image-editing' target='_blank'>Bria.ai</a><br>"
+    "<a href='https://platform.bria.ai/console/api/image-editing' target='_blank'>Bria.ai</a>, "
     "<a href='https://fal.ai/models/fal-ai/bria/background/remove' target='_blank'>fal.ai</a><br>"
     "ComfyUI node is available here: "
     "<a href='https://github.com/Bria-AI/ComfyUI-BRIA-API' target='_blank'>ComfyUI Node</a><br>"
