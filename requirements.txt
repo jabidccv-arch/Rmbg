@@ -1,4 +1,4 @@
-torch
+torch==2.5.1
 accelerate==1.9.0
 opencv-python
 spaces
@@ -10,7 +10,7 @@ prettytable
 typing
 scikit-image
 huggingface_hub
-transformers>=4.39.1
+transformers==4.53.3
 gradio
-gradio_imageslider
+gradio_imageslider>=0.0.18
 loadimg>=0.1.1
